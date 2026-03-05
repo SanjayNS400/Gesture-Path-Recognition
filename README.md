@@ -1,1 +1,3 @@
-# Gesture-Path-Recognition
+Steps To Run:
+1. npm install
+2. npm run dev
